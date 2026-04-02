@@ -2,6 +2,12 @@
 using namespace std;
 int main()
 {
-    cout <<"hello world"; // comment
+    int firstNum, secondNum;
+    cout <<"Input first Number:"; 
+    cin >>firstNumb;
+    cout <<"Input second Number:";
+    cin >>secondNum;
+
+    cout<< "sum="<<firstNum+secondNum;
     return 0;
 }
